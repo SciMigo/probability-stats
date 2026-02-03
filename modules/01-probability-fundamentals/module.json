@@ -1,0 +1,16 @@
+{
+  "id": "01-probability-fundamentals",
+  "title": "Probability Fundamentals",
+  "subtitle": "Events, outcomes, and the rules of chance",
+  "description": "Coming soon.",
+  "estimatedMinutes": 40,
+  "status": "planned",
+  "generation": {
+    "minSlides": 8,
+    "maxSlides": 12,
+    "targetSeconds": 420,
+    "referenceFiles": [],
+    "enableImages": true,
+    "preset": "probability_stats"
+  }
+}

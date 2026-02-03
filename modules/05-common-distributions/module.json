@@ -1,0 +1,16 @@
+{
+  "id": "05-common-distributions",
+  "title": "Common Distributions",
+  "subtitle": "Normal, Binomial, Poisson, and friends",
+  "description": "Coming soon.",
+  "estimatedMinutes": 40,
+  "status": "planned",
+  "generation": {
+    "minSlides": 8,
+    "maxSlides": 12,
+    "targetSeconds": 420,
+    "referenceFiles": [],
+    "enableImages": true,
+    "preset": "probability_stats"
+  }
+}

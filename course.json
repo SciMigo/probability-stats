@@ -1,0 +1,58 @@
+{
+  "id": "probability-stats",
+  "version": "0.1.0",
+  "title": "Probability & Statistics",
+  "subtitle": "From intuition to inference—with data you can see",
+  "description": "Build statistical intuition through simulation and visualization. Understand distributions, hypothesis testing, and Bayesian reasoning—grounded in real data.",
+
+  "overview": "Probability and statistics are everywhere—from A/B testing to medical trials to machine learning. This course builds your intuition by letting you see the math in action.\n\nInstead of memorizing formulas, you'll generate data, run simulations, and watch distributions emerge. The AI tutor can create synthetic datasets on the fly, helping you understand why the Central Limit Theorem works or why Bayes' Theorem feels counterintuitive.\n\nWord problems that usually trip students up become manageable when you can explore similar problems and see the patterns.",
+
+  "branding": {
+    "tagline": "See the math, trust the data",
+    "accentColor": "#10B981"
+  },
+
+  "prerequisites": [
+    "Basic algebra and arithmetic",
+    "Familiarity with Python helpful but not required",
+    "No prior statistics experience needed"
+  ],
+
+  "learningOutcomes": [
+    "Understand probability fundamentals: events, independence, conditional probability",
+    "Master Bayes' Theorem and apply it to real-world problems",
+    "Work with common distributions: Normal, Binomial, Poisson, Exponential",
+    "Understand expected value, variance, and the Central Limit Theorem",
+    "Perform hypothesis testing and interpret p-values correctly",
+    "Build confidence intervals and understand their meaning",
+    "Apply statistical concepts using Python (NumPy, SciPy, Matplotlib)",
+    "Develop intuition through simulation and visualization"
+  ],
+
+  "sourceAttribution": "Inspired by Statistics 110 (Harvard) and Seeing Theory (Brown University).",
+
+  "terminologyMapping": [],
+
+  "modules": [
+    "01-probability-fundamentals",
+    "02-conditional-probability",
+    "03-bayes-theorem",
+    "04-random-variables",
+    "05-common-distributions",
+    "06-expected-value-variance",
+    "07-central-limit-theorem",
+    "08-hypothesis-testing",
+    "09-confidence-intervals",
+    "10-bayesian-inference"
+  ],
+
+  "estimatedTotalHours": 12,
+
+  "pricing": {
+    "tier": "free",
+    "previewModules": ["01-probability-fundamentals", "02-conditional-probability"]
+  },
+
+  "status": "planned",
+  "plannedLaunch": "2026-Q2"
+}
